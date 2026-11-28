@@ -1,0 +1,43 @@
+MINECRAFT JAVA - FARM XP (WINDOWS)
+
+1. Extraire toute l'archive dans un dossier.
+2. Lancer Minecraft Java et entrer dans le monde, face aux mobs.
+3. Utiliser le mode fenetre ou fenetre sans bordure.
+4. Appuyer sur F3 + P dans Minecraft pour DESACTIVER la pause a la perte
+   de focus. Verifier le message du jeu. Sur certains PC : Fn + F3 + P.
+5. Double-cliquer sur Lancer-Farm.cmd. Aucune installation supplementaire.
+6. Choisir la fenetre Minecraft ; Actualiser si necessaire.
+7. Regler le delai (800 ms par defaut, ajuster selon ton arme).
+8. Revenir en jeu, fermer les menus et appuyer sur F6 : marche/arret.
+   F8 arrete aussi les clics. Les boutons de l'interface fonctionnent
+   meme si les raccourcis sont deja reserves par une autre application.
+9. Passer a une autre application avec Alt + Tab. Ne PAS reduire Minecraft.
+   La fenetre peut rester derriere les autres fenetres.
+
+Le script envoie uniquement des messages de bouton gauche a la fenetre
+selectionnee. Il ne deplace pas la souris et ne demande pas le focus.
+Il s'arrete si la fenetre du jeu disparait ou est reduite.
+Fermer l'interface arrete le script. Aucun service ni demarrage automatique.
+Le lanceur applique ExecutionPolicy Bypass uniquement a ce processus ;
+il ne modifie pas la configuration permanente de PowerShell.
+
+LIMITES
+Le compteur mesure les clics ENVOYES, pas les coups confirmes par le jeu.
+La reception des clics en arriere-plan depend du client et des mods.
+Si Minecraft ignore ces messages, ce script ne peut pas forcer le jeu
+a les accepter. Une adaptation cote jeu (mod compatible avec ta version
+et ton chargeur Fabric/Forge/NeoForge) sera alors necessaire.
+Les menus, le chat, l'ecran de mort, etc. ne sont pas detectes : F8 pour
+arreter avant de les utiliser. Aucun clic n'est envoye a une autre appli,
+mais les clics restent actifs sur les menus de la fenetre Minecraft.
+Minecraft et le script doivent avoir des droits Windows compatibles :
+preferer lancer les deux normalement, sans mode administrateur.
+Ne pas utiliser simultanement plusieurs instances de cet outil.
+
+VERIFICATION
+Compilation et interface verifiees sur Windows. Envoi/reception d'une
+paire de messages sur une fenetre de test, sans changement de focus.
+Le fonctionnement dans ta partie Minecraft n'a pas ete teste ici.
+
+REFERENCE TECHNIQUE
+https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-postmessagew
