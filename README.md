@@ -32,7 +32,7 @@ Les raccourcis sont globaux : ils fonctionnent aussi quand une autre application
 - Les messages de clic sont envoyés uniquement à la fenêtre sélectionnée, sans l'activer.
 - La fermeture ou la réduction de cette fenêtre arrête les clics.
 - Le compteur indique les frappes envoyées, sans confirmer leur prise en compte par le jeu.
-- Le fonctionnement en arrière-plan dépend du client et des mods. Il a été confirmé par l'utilisateur sur son profil NeoForge 1.21.1.
+- Le fonctionnement en arrière-plan dépend du client et des mods.
 - Le script ne détecte pas les zombies et ne déplace pas le viseur : les mobs doivent passer devant celui-ci.
 - Les menus du jeu, le chat et l'écran de mort ne sont pas détectés. Arrête les clics avec F8 avant de les utiliser.
 - Lance Minecraft et le script avec des droits compatibles, de préférence sans mode administrateur.
